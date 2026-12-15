@@ -26,6 +26,8 @@
 
 ## 构建
 
+完整的依赖下载、目录摆放、工程路径修改与常见报错处理见 [docs/环境搭建.md](docs/环境搭建.md)。
+
 环境：Windows + Visual Studio 2022（v143 工具集，C++17，x64）。
 
 仓库内含源码、着色器与 VS 工程，**第三方依赖与本机框架头文件不随仓库分发**，需要自行准备：
@@ -77,6 +79,7 @@ shaders/
   ui.vert/.frag     小地图与标记叠加层
 docs/
   低恐后室场景_项目说明.docx   设计说明（含实现细节、氛围设计与约束自检）
+  环境搭建.md                  依赖安装、目录配置与常见报错
   screenshots/                 六张运行截图
 dkcj.sln / dkcj.vcxproj        Visual Studio 工程
 ```
