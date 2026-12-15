@@ -1,0 +1,31 @@
+# 构建产物
+x64/
+Debug/
+Release/
+build/
+out/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.obj.enc
+*.tlog
+*.lastbuildstate
+
+# Visual Studio 本地状态
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+ipch/
+
+# 运行日志与备份
+*.log
+dkcj_log.txt
+backup/
+
+# 系统与编辑器杂项
+Thumbs.db
+desktop.ini
+.DS_Store
